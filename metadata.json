@@ -1,0 +1,7 @@
+{
+  "name": "GasySchool Manager",
+  "description": "Système de gestion scolaire complet pour Madagascar. Multi-établissement, suivi des élèves, notes, bulletins et finance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
